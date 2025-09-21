@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Mineral Water Bottle",
+    "brand": "Aquafina",
+    "material": "Plastic",
+    "capacity_ml": 500,
+    "color": "Transparent",
+    "reusable": false,
+    "price_usd": 0.5,
+    "image_url": "https://example.com/images/mineral-water-bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sports Water Bottle",
+    "brand": "Nike",
+    "material": "Stainless Steel",
+    "capacity_ml": 750,
+    "color": "Blue",
+    "reusable": true,
+    "price_usd": 15.0,
+    "image_url": "https://example.com/images/sports-water-bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Glass Juice Bottle",
+    "brand": "Generic",
+    "material": "Glass",
+    "capacity_ml": 300,
+    "color": "Clear",
+    "reusable": true,
+    "price_usd": 3.0,
+    "image_url": "https://example.com/images/glass-juice-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Thermal Flask",
+    "brand": "Thermos",
+    "material": "Stainless Steel",
+    "capacity_ml": 1000,
+    "color": "Silver",
+    "reusable": true,
+    "insulated": true,
+    "price_usd": 25.0,
+    "image_url": "https://example.com/images/thermal-flask.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Plastic Milk Bottle",
+    "brand": "Local Dairy",
+    "material": "Plastic",
+    "capacity_ml": 1000,
+    "color": "White",
+    "reusable": false,
+    "price_usd": 2.0,
+    "image_url": "https://example.com/images/plastic-milk-bottle.jpg"
+  }
+]
